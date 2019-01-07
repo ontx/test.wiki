@@ -1,0 +1,9 @@
+Welcome to the test wiki!
+
+{| class="wikitable"
+|-
+! Whoa
+|-
+| Yeah
+|-
+|}
