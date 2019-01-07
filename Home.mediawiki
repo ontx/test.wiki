@@ -12,3 +12,11 @@ Welcome to the test wiki!
 : that
 
 <code>code</code> is here
+
+{| class="wikitable"
+|-
+| (constructor) || creates a thing
+|-
+| blarg() || blarg the thing
+|-
+|}
