@@ -7,3 +7,6 @@ Welcome to the test wiki!
 | Yeah
 |-
 |}
+
+; thing
+: that
