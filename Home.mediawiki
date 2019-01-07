@@ -14,8 +14,10 @@ Welcome to the test wiki!
 <code>code</code> is here
 
 {| class="wikitable"
-|-
-| class="t-par" | (constructor)
+|- class="t-par"
+| count
+| -
+| the size of the list
 |-
 | creates a thing
 |-
